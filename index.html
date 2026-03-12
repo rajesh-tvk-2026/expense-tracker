@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>Daily Expense Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Daily Expense Tracker</h1>
+
+<form id="expenseForm">
+
+<label>Date</label>
+<input type="date" id="date" required>
+
+<label>Category</label>
+<select id="category">
+<option>Food</option>
+<option>Bill</option>
+<option>Petrol</option>
+<option>Entertainment</option>
+<option>Medical</option>
+<option>Travel</option>
+</select>
+
+<label>Amount</label>
+<input type="number" id="amount" required>
+
+<button type="submit">Add Expense</button>
+
+</form>
+
+<a href="summary.html">
+<button class="summary-btn">View Summary</button>
+</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
